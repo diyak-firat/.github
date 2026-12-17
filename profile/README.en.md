@@ -4,6 +4,8 @@
 
 **Fırat University Student Society for Natural Language Processing and Artificial Intelligence Research**
 
+Website: **[diyak.org.tr](https://diyak.org.tr/en/)**
+
 We are a student research community that does not merely use AI and large language models from the outside, but dissects their internals, measures their limits, and builds open tools from scratch. We work on natural language processing, large language models, evaluation benchmarks, and open-source AI tooling, with a particular focus on hard problems in Turkish and other low-resource languages.
 
 ## Focus areas

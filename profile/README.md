@@ -4,6 +4,8 @@
 
 **Fırat Üniversitesi Doğal Dil İşleme ve Yapay Zekâ Araştırmaları Öğrenci Topluluğu**
 
+Web sitesi: **[diyak.org.tr](https://diyak.org.tr)**
+
 Yapay zekâ ve büyük dil modellerini yalnızca dışarıdan kullanan değil, iç mekanizmalarını söken, ölçen ve sıfırdan üreten bir araştırma topluluğuyuz. Doğal dil işleme, büyük dil modelleri, değerlendirme ölçütleri ve açık kaynak yapay zekâ araçları üzerine çalışıyor, özellikle Türkçe ve düşük kaynaklı dillerdeki zorlu problemlere odaklanıyoruz.
 
 ## Odak alanlarımız
