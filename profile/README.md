@@ -8,10 +8,10 @@ Yapay zekâ ve büyük dil modellerini yalnızca dışarıdan kullanan değil, i
 
 ## Odak alanlarımız
 
-- **Dil modelleri ve NLP:** Mimari incelemeler, verimli ince ayar yöntemleri ve Türkçe odaklı deneysel çalışmalar
-- **Haftalık makale özetleri ve tekrar deneyleri:** Güncel makalelerin anlaşılır Türkçe özetleri ve seçili çalışmaların Türkçe veri kümeleri üzerindeki kod düzeyinde tekrar deneyleri
-- **Açık veri ve değerlendirme:** Yeni veri kümeleri, ölçüm protokolleri ve tekrar üretilebilir test hatları
-- **Yarışma ve yayın:** TEKNOFEST, TÜBİTAK, uluslararası shared-task yarışmaları ve akademik bildiriler
+- **Dil modelleri ve NLP:** Mimari incelemeler, verimli ince ayar yöntemleri ve Türkçe odaklı deneysel çalışmalar.
+- **Haftalık makale özetleri ve tekrar deneyleri:** Güncel makalelerin anlaşılır Türkçe özetleri ve seçili çalışmaların Türkçe veri kümeleri üzerindeki kod düzeyinde tekrar deneyleri.
+- **Açık veri ve değerlendirme:** Yeni veri kümeleri, ölçüm protokolleri ve tekrar üretilebilir test hatları.
+- **Yarışma ve yayın:** TEKNOFEST, TÜBİTAK, uluslararası shared-task yarışmaları ve akademik bildiriler.
 
 ## Öne çıkan açık çalışmalar
 

@@ -8,10 +8,10 @@ We are a student research community that does not merely use AI and large langua
 
 ## Focus areas
 
-- **Language models and NLP:** Architecture analyses, parameter-efficient fine-tuning, and Turkish-focused experimental studies
-- **Weekly paper summaries and replications:** Clear Turkish summaries of recent papers alongside code-level replications of selected studies on Turkish datasets
-- **Open data and evaluation:** New datasets, measurement protocols, and reproducible evaluation pipelines
-- **Competitions and publications:** TEKNOFEST, TÜBİTAK, international shared tasks, and academic papers
+- **Language models and NLP:** Architecture analyses, parameter-efficient fine-tuning, and Turkish-focused experimental studies.
+- **Weekly paper summaries and replications:** Clear Turkish summaries of recent papers alongside code-level replications of selected studies on Turkish datasets.
+- **Open data and evaluation:** New datasets, measurement protocols, and reproducible evaluation pipelines.
+- **Competitions and publications:** TEKNOFEST, TÜBİTAK, international shared tasks, and academic papers.
 
 ## Featured open work
 
