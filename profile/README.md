@@ -20,7 +20,7 @@ Yapay zekâ ve büyük dil modellerini yalnızca dışarıdan kullanan değil, i
 
 | Tekrar Deneyi / Çalışma | İncelenen Makale | Deneyi Yürüten | Özet | Kod |
 | :--- | :--- | :--- | :---: | :--- |
-| **Türkçe Duruş Tespiti: `[MASK]` vs. `[CLS]`** (`ModernBERT-TR`, `TabiBERT`, `BERTurk`) | Clavié vd. (2025), [arXiv:2502.03793](https://arxiv.org/abs/2502.03793) | [@Mohammed-Darrige](https://github.com/Mohammed-Darrige) | []([https://github.com/Mohammed-Darrige/all-in-the-mask-tr](https://diyak.org.tr/blog/her-sey-maskta-gizli-bert-benzeri-modellerle-uretken-siniflandirma/)) | [all-in-the-mask-tr](https://github.com/Mohammed-Darrige/all-in-the-mask-tr) |
+| **Türkçe Duruş Tespiti: `[MASK]` vs. `[CLS]`** (`ModernBERT-TR`, `TabiBERT`, `BERTurk`) | Clavié vd. (2025), [arXiv:2502.03793](https://arxiv.org/abs/2502.03793) | [@Mohammed-Darrige](https://github.com/Mohammed-Darrige) | [blog]([https://github.com/Mohammed-Darrige/all-in-the-mask-tr](https://diyak.org.tr/blog/her-sey-maskta-gizli-bert-benzeri-modellerle-uretken-siniflandirma/)) | [all-in-the-mask-tr](https://github.com/Mohammed-Darrige/all-in-the-mask-tr) |
 
 ---
 
